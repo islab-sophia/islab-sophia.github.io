@@ -1,6 +1,5 @@
 # Publications
 
-
 [Home](index.md) |
 [Research](research.md) |
 [Publications](publications.md) |
