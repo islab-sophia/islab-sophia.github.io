@@ -1,12 +1,10 @@
-# Research
-
 [Home](index.md) |
 [Research](research.md) |
 [Publications](publications.md) |
 [People](people.md) |
 [GitHub](https://github.com/islab-sophia)
 
----
+# Research
 
 ## 畳み込みニューラルネットワークにおける周辺予測パディングによる位置不変性の向上
 
