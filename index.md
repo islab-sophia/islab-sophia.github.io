@@ -48,8 +48,7 @@ Yuji Akamatsu and Takao Yamanaka, "When Attention Does Not Explain the Peak: Tem
 https://arxiv.org/abs/2610.07080  
 https://tai-eval.github.io/  
 
-<img height="200" alt="image" src="https://github.com/user-attachments/assets/5fde0331-c349-43fb-b3a7-c970a28d413a" />
-<img height="200" alt="image" src="https://github.com/user-attachments/assets/1b4c9a1a-dfcc-48b5-accf-4dbebd44d051" />
+<img width="1335" height="537" alt="image" src="https://github.com/user-attachments/assets/1555b0ab-fa67-4945-bc0c-3b5111e5e6ca" />
 
 
 ### Nov. 09, 2024
