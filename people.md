@@ -1,4 +1,3 @@
-# People
 
 [Home](index.md) |
 [Research](research.md) |
@@ -6,7 +5,7 @@
 [People](people.md) |
 [GitHub](https://github.com/islab-sophia)
 
----
+# People
 
 ## Faculty | 教員
 
