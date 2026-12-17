@@ -50,4 +50,4 @@ ECCV 2024に全天球画像生成に関する論文が採択されました。
 by Geometric Distortion Correction"
 
 European Conference on Computer Vision (ECCV), 2024. [Paper](https://arxiv.org/abs/2409.09969)  
-<img width="2177" height="393" alt="image" src="https://github.com/user-attachments/assets/02556304-1fdd-4d1a-a276-f1f2ebf2af63" />
+<img alt="image" src="https://github.com/user-attachments/assets/02556304-1fdd-4d1a-a276-f1f2ebf2af63" />
