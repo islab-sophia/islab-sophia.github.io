@@ -61,10 +61,6 @@ Yuji Akamatsu and Takao Yamanaka, "When Attention Does Not Explain the Peak: Tem
 
 ECCV 2024に全天球画像生成に関する論文が採択されました。
 
-**Atsuya Nakata and Takao Yamanaka**
-
-"2S-ODIS: Two-Stage Omni-Directional Image Synthesis
-by Geometric Distortion Correction"
-
-European Conference on Computer Vision (ECCV), 2024. [Paper](https://arxiv.org/abs/2409.09969)  
+Atsuya Nakata and Takao Yamanaka, "2S-ODIS: Two-Stage Omni-Directional Image Synthesis by Geometric Distortion Correction, "
+European Conference on Computer Vision (ECCV), 2024. [arXiv](https://arxiv.org/abs/2409.09969)  
 <img alt="image" src="https://github.com/user-attachments/assets/02556304-1fdd-4d1a-a276-f1f2ebf2af63" />
