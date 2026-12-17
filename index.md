@@ -33,6 +33,16 @@ Our main research topics are related to the field of computer vision.
 
 ## News
 
+### Sep. 24, 2026
+
+NeurIPS2026 Workshop, TAE (Trust-AI-Eval)に赤松さんの論文が採択されました。Sydney, Australia, December 11 or 12, 2026で開催されます。
+
+Yuji Akamatsu and Takao Yamanaka, "When Attention Does Not Explain the Peak: Temporal Reference vs. Forecast Output in Attention-Based Time-Series Forecasting," NeurIPS2026 Workshop, TAE, Sydney, Australia.  
+https://tai-eval.github.io/  
+<img alt="image" src="https://github.com/user-attachments/assets/5fde0331-c349-43fb-b3a7-c970a28d413a" />
+<img alt="image" src="https://github.com/user-attachments/assets/1b4c9a1a-dfcc-48b5-accf-4dbebd44d051" />
+
+
 ### Nov. 09, 2024
 
 大学のウェブサイトに教員インタビューが掲載されました。
