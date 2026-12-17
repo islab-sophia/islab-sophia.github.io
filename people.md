@@ -10,7 +10,7 @@
 
 ## Faculty | 教員
 
-**Takao Yamanaka, Associate Professor 准教授 山中 高夫**
+Takao Yamanaka, Associate Professor 准教授 山中 高夫
 
 [http://pweb.cc.sophia.ac.jp/takao-y/](http://pweb.cc.sophia.ac.jp/takao-y/)
 
