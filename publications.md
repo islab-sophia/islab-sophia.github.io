@@ -1,14 +1,11 @@
-# Publications
-
 [Home](index.md) |
 [Research](research.md) |
 [Publications](publications.md) |
 [People](people.md) |
 [GitHub](https://github.com/islab-sophia)
 
+# Publications
 Some of the codes are available at [islab-sophia@GitHub](https://github.com/islab-sophia).
-
----
 
 ## Journal Papers
 
