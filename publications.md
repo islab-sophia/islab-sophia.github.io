@@ -1,3 +1,5 @@
+Intelligent Sensing Laboratory, Sophia University
+
 [Home](index.md) |
 [Research](research.md) |
 [Publications](publications.md) |
