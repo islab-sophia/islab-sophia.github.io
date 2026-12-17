@@ -37,19 +37,18 @@ Our main research topics are related to the field of computer vision.
 
 AAAI 2027 Workshop, AI4TS (AI for Time Series Analysis)に時系列データ分析のxAIに関する論文論文が採択されました。Montreal, Canada, February 22, 2027で開催されます。
 
-Yuji Akamatsu and Takao Yamanaka, "How Well Do Gradients Explain Forecast Responses? Perturbation-Dependent Faithfulness in Time-Series Forecasting," AAAI 2027 Workshop, AI4TS, Montreal, Canada.  
-https://uconn-dsis.github.io/ai4ts-aaai2027/  
+Yuji Akamatsu and Takao Yamanaka, "How Well Do Gradients Explain Forecast Responses? Perturbation-Dependent Faithfulness in Time-Series Forecasting," AAAI2027 Workshop, AI4TS, Montreal, Canada.  
+[AAAI2027 Workshop, AI4TS](https://uconn-dsis.github.io/ai4ts-aaai2027/)  
 
 ### Sep. 24, 2026
 
 NeurIPS2026 Workshop, TAE (Trust-AI-Eval)に時系列データ分析のxAIに関する論文が採択されました。Sydney, Australia, December 11 or 12, 2026で開催されます。
 
 Yuji Akamatsu and Takao Yamanaka, "When Attention Does Not Explain the Peak: Temporal Reference vs. Forecast Output in Attention-Based Time-Series Forecasting," NeurIPS2026 Workshop, TAE, Sydney, Australia.  
-https://arxiv.org/abs/2610.07080  
-https://tai-eval.github.io/  
+[arXiv](https://arxiv.org/abs/2610.07080)  
+[NeurIPS2026 Workshop, TAE](https://tai-eval.github.io/)  
 
 <img width="1335" height="537" alt="image" src="https://github.com/user-attachments/assets/1555b0ab-fa67-4945-bc0c-3b5111e5e6ca" />
-
 
 ### Nov. 09, 2024
 
