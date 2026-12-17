@@ -1,3 +1,9 @@
 title: Intelligent Sensing Laboratory
 description: Sophia University, Japan
 theme: jekyll-theme-minimal
+
+url: "https://islab-sophia.github.io"
+baseurl: ""
+
+plugins:
+  - jekyll-sitemap
