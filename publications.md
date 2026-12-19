@@ -35,7 +35,7 @@ Some of the codes are available at [islab-sophia@GitHub](https://github.com/isla
 [arXiv](https://arxiv.org/abs/2307.07729)
 
 - Kensuke Mukai and Takao Yamanaka, "Improving Translation Invariance in Convolutional Neural Networks with Peripheral Prediction Padding," IEEE International Conference on Image Processing (ICIP), 2023, Kuala Lumpur, Malaysia.
-[arXiv](https://arxiv.org/abs/2307.07725] | [GitHub https://github.com/islab-sophia/pp-pad)
+[arXiv](https://arxiv.org/abs/2307.07725) | [GitHub](https://github.com/islab-sophia/pp-pad)
 
 - Keisuke Okubo and Takao Yamanaka, "Omni-Directional Image Generation from Single Snapshot Image," IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2020, Toronto, Canada (Virtual Conference).
 [arXiv](https://arxiv.org/abs/2010.05600) | [GitHub](https://github.com/keisuke-okb/class-conditioned-ODI-generator-pytorch)
